@@ -1,6 +1,6 @@
-Conversor de Moedas - Para Atividade Substituta Enade 
+# Conversor de Moedas - Para Atividade Substituta Enade 
 
-#Descrição do APP
+## Descrição do APP
 Aplicativo Android nativo desenvolvido em Kotlin e Jetpack Compose para conversão de moedas em tempo real.
 
 ## Arquitetura
@@ -12,7 +12,7 @@ O projeto segue a arquitetura recomendada pela Google:
 - Professor, eu implementei a arquitetura com separação de responsabilidades (ViewModel, Repositório e UI).
 - Como o app é 'Single Activity' e tem apenas uma funcionalidade, optei por manter as camadas no mesmo arquivo para facilitar a visualização do código completo durante o desenvolvimento, mas mantendo a separação lógica entre elas
 
-##Capturas de Tela
+## Capturas de Tela
 <img width="493" height="984" alt="image" src="https://github.com/user-attachments/assets/7cd493b5-88b3-4ac9-9f11-5d30730d5c38" />
 
 <img width="573" height="80" alt="image" src="https://github.com/user-attachments/assets/d6e68d7d-6397-4ee0-be05-74cf43e7575f" />
@@ -26,7 +26,7 @@ O projeto segue a arquitetura recomendada pela Google:
 - Listagem de moedas disponíveis.
 - Conversão em tempo real.
 
-##Referências
+## Referências
 - [Guia de Arquitetura de Apps Android (Google)](https://developer.android.com/topic/architecture)
 - [Documentação da API Frankfurter](https://www.frankfurter.app/docs/)
 - [Vídeo Como consumir APIs com Retrofit usando Android e Kotlin](https://www.youtube.com/watch?v=U3Nmw0_BMVs).
